@@ -9,5 +9,3 @@ Balance basée sur Arduino pour peser des modèles réduits d'avions. Relativeme
 * Avec l'ESP8266, les réglages peuvent également être effectués facilement via la page Web
 * Les paramètres sont enregistrés de manière permanente dans l'EEprom et ne doivent pas être reparamétrés après une mise à jour du logiciel
 * Seulement quelques composants requis, ce qui rend l'assemblage rapide et facile
-
-
