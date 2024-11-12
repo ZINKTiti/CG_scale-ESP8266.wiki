@@ -5,3 +5,4 @@
 
 * [ESP8266](https://github.com/ZINKTiti/CG_scale-1/wiki/HOME:-ESP32)
 > * [Apercu](https://github.com/ZINKTiti/CG_scale-1/wiki/HOME:-ESP32#aper%C3%A7u)
+> * [Montage](https://github.com/ZINKTiti/CG_scale-1/wiki/HOME:-ESP32#montage)
