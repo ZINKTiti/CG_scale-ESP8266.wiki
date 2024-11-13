@@ -10,3 +10,7 @@
 > > * [Liste de Matériels](ESP8266#liste-du-mat%C3%A9riel)
 > > * [Mécanique](ESP8266#m%C3%A9canique)
 > * [Electronique](ESP8266#electronique)
+
+***
+
+> * [V2.X](V2.X)
