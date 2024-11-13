@@ -15,3 +15,4 @@
 
 > * [V2.X](V2.X)
 > > * [Solution 1: pyFlasher](V2.X#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
+> > * [Solution 2: IDE Arduino](V2.X#solution-2--charger-le-firmware-avec-lide-arduino)
