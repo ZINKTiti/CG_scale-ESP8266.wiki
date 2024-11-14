@@ -1,10 +1,11 @@
 # [FRANCAIS](FRANCAIS)
 ***
+> ## [Montage Mécanique](MECANIQUE-BALANCE-FR)
+***
 > ## [Montage ESP8266](ESP8266_FR)
 > * [Apercu](ESP8266_FR#aper%C3%A7u)
 > * [Montage](ESP8266_FR#montage)
 > > * [Liste de Matériels](ESP8266_FR#liste-du-mat%C3%A9riel)
-> > * [Mécanique](ESP8266_FR#m%C3%A9canique)
 > > * [Electronique](ESP8266_FR#electronique)
 ***
 > ## [V2.X programation](V2.X_FR)
