@@ -40,7 +40,7 @@ L'électronique est soudée ensemble selon le schéma suivant :
 
 ![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266.png)
 
-Si seulement deux cellules de pesée sont requises, la cellule no. 3 omis.
+Si seulement deux cellules de pesée sont requises, la cellule no 3 est omis.
 Si la mesure de tension n'est pas nécessaire, les deux résistances R1 et R2 peuvent être omises. 
 Si d'autres résistances sont utilisées, les valeurs doivent être ajustées dans les paramètres.
 
