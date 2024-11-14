@@ -1,6 +1,4 @@
-[# HOME](https://github.com/ZINKTiti/CG_scale-1/wiki)
-
-# FRANCAIS
+[# FRANCAIS](https://github.com/ZINKTiti/CG_scale-1/wiki)
 ***
 > ## ESP8266
 > [ESP8266](ESP8266_FR)
