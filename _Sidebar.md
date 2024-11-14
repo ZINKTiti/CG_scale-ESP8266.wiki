@@ -23,6 +23,7 @@
 > ## Manuel d'utilisation
 > * [Connection](Connection)
 > * [Paramètres Wi-Fi](Paramètres-Wi‐Fi)
+> * [Paramètres-mécaniques](Paramètres-mécaniques)
 
 ***
 ***
