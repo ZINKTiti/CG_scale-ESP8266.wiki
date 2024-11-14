@@ -8,7 +8,7 @@
 > * [Montage](ESP8266_FR#montage)
 > > * [Liste de Matériels](ESP8266_FR#liste-du-mat%C3%A9riel)
 > > * [Mécanique](ESP8266_FR#m%C3%A9canique)
-> * [Electronique](ESP8266_FR#electronique)
+> > * [Electronique](ESP8266_FR#electronique)
 ***
 > * [V2.X](V2.X_FR)
 > > * [Solution 1: pyFlasher](V2.X_FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
