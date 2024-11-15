@@ -6,4 +6,9 @@ You can find the full description [HERE](ENGLISH)
 # FRANCAIS
 
 Voici le guide de montage et d'utilisation de cette balance pour model réduit
-Vous trouver toute la description [ICI](FRANCAIS) 
+Vous trouver toute la description [ICI](FRANCAIS)
+
+# DEUTSCH
+
+Hier finden Sie die Montage- und Bedienungsanleitung für diese Modellwaage
+Sie finden die gesamte Beschreibung [HIER](https://github.com/nightflyer88/CG_scale/wiki)
