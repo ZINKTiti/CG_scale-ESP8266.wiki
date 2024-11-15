@@ -29,7 +29,7 @@
 ***
 ***
 # [ENGLISH](ENGLISH)
-> ## [Montage Assembly](MECANIQUE BALANCE EN)
+> ## [Montage Assembly](MECANIQUE-BALANCE-EN)
 ***
 > ## [Assembly ESP8266](ESP8266_EN)
 > * [Overview](ESP8266_EN#aper%C3%A7u)
