@@ -74,7 +74,21 @@ Le HX711 et l'ESP8266 seront monter sur des supports ou pas à vous de voir.
 
 Vous trouverez l'ensemble des typons pour le PCB [ICI](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc/Production%20PCB)
 
-Vous pouvez aussi extraire les fichiers au format SVG ou Gerber étendu en installant [FRITZING](https://fritzing.org/) et en ouvrant le fichier [CG_scale_schema_ESP8266_PCB.fzz](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc)   
+Vous pouvez aussi extraire les fichiers au format SVG ou Gerber étendu en installant [FRITZING](https://fritzing.org/) et en ouvrant le fichier [CG_scale_schema_ESP8266_PCB.fzz](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc)
+
+Une simplification de ce PCD pourrait être envisagé mais il demande une modification des settings
+Pour cela dans le fichier [settings_ESP8266.h](https://github.com/ZINKTiti/CG_scale-1/blob/master/settings_ESP8266.h)
+
+Les lignes suivante doivent être modifié : 
+
+<code>
+#define PIN_LOADCELL1_DOUT            D6
+#define PIN_LOADCELL1_PD_SCK          D5
+#define PIN_LOADCELL2_DOUT            D2
+#define PIN_LOADCELL2_PD_SCK          D1
+#define PIN_LOADCELL3_DOUT            D7
+#define PIN_LOADCELL3_PD_SCK          D0
+</code>
 
 
 
