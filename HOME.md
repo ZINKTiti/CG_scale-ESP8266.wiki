@@ -1,1 +1,4 @@
-faire la presentation dans les trois langue
+# FRANCAIS
+
+Voici le guide de montage et d'utilisation de cette balance
+Vous trouver toute la description 
