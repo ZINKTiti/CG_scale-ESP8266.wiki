@@ -4,4 +4,4 @@ Pour que l'échelle CG détermine le centre de gravité, quelques paramètres m�
 
 Enregistrez ensuite les valeurs en haut à droite.
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/img/cgscale_settings_mechanic.png)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/img_DE/cgscale_settings_mechanic.png)
