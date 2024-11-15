@@ -90,13 +90,23 @@ Les lignes suivante doivent être modifié :
 #define PIN_LOADCELL3_PD_SCK          D0
 </code>
 
+## Version PCB Optimiser
 
+Cette version réduit le nombre de strap mais demande une modification du code.
 
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266_PCB_Optimise.png)
 
+Pour ce PCB il faudrait modifier des settings de la façon suivante avant de loader le firmware dans le PCB
+[settings_ESP8266.h](https://github.com/ZINKTiti/CG_scale-1/blob/4951511ca70f8681d6a32b57f49e70810b5bc2c5/settings_ESP8266.h#L48)
 
-
-
-
+<code>
+#define PIN_LOADCELL1_DOUT            D1
+#define PIN_LOADCELL1_PD_SCK          D0
+#define PIN_LOADCELL2_DOUT            D6
+#define PIN_LOADCELL2_PD_SCK          D5
+#define PIN_LOADCELL3_DOUT            D8
+#define PIN_LOADCELL3_PD_SCK          D7
+</code>
 
 
 
