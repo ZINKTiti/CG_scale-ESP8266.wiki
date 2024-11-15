@@ -7,6 +7,10 @@
 > * [Montage](ESP8266_FR#montage)
 > > * [Liste de Matériels](ESP8266_FR#liste-du-mat%C3%A9riel)
 > > * [Electronique](ESP8266_FR#electronique)
+> > > 1. [Conf Minimal](ESP8266_FR#conf-minimal)
+> > > 2. [Conf Ecran](ESP8266_FR#conf-ecran)
+> > > 3. [Conf Mesure Batterie](ESP8266_FR#mesure-batterie)
+> > > 4. [Conf PCB](ESP8266_FR#version-pcb)
 ***
 > ## [V2.X programation](V2.X_FR)
 > * [Solution 1: pyFlasher](V2.X_FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
