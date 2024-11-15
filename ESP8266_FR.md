@@ -77,7 +77,7 @@ Vous trouverez l'ensemble des typons pour le PCB [ICI](https://github.com/ZINKTi
 Vous pouvez aussi extraire les fichiers au format SVG ou Gerber étendu en installant [FRITZING](https://fritzing.org/) et en ouvrant le fichier [CG_scale_schema_ESP8266_PCB.fzz](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc)
 
 Une simplification de ce PCD pourrait être envisagé mais il demande une modification des settings
-Pour cela dans le fichier [settings_ESP8266.h](https://github.com/ZINKTiti/CG_scale-1/blob/master/settings_ESP8266.h)
+Pour cela dans le fichier [settings_ESP8266.h](https://github.com/ZINKTiti/CG_scale-1/blob/4951511ca70f8681d6a32b57f49e70810b5bc2c5/settings_ESP8266.h#L48)
 
 Les lignes suivante doivent être modifié : 
 
