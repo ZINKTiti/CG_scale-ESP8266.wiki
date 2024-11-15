@@ -1,35 +1,5 @@
 # [HOME](HOME)
 ***
-# [FRANCAIS](FRANCAIS)
-***
-> ## [Montage Mécanique](MECANIQUE-BALANCE-FR)
-***
-> ## [Montage ESP8266](ESP8266_FR)
-> * [Apercu](ESP8266_FR#aper%C3%A7u)
-> * [Montage](ESP8266_FR#montage)
-> > * [Liste de Matériels](ESP8266_FR#liste-du-mat%C3%A9riel)
-> > * [Electronique](ESP8266_FR#electronique)
-> > > 1. [Conf Minimal](ESP8266_FR#conf-minimal)
-> > > 2. [Conf Ecran](ESP8266_FR#conf-ecran)
-> > > 3. [Conf Mesure Batterie](ESP8266_FR#mesure-batterie)
-> > > 4. [Conf PCB](ESP8266_FR#version-pcb)
-***
-> ## [V2.X programation](V2.X_FR)
-> * [Solution 1: pyFlasher](V2.X_FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
-> * [Solution 2: IDE Arduino](V2.X_FR#solution-2--charger-le-firmware-avec-lide-arduino)
-> > 1. [Installer IDE](V2.X_FR#installer-lide-arduino)
-> > 2. [Installation des bibliothèques](V2.X_FR#installer-lide-arduino)
-> > 3. [Outil install page Web](V2.X_FR#installer-lide-arduino)
-> > 4. [Charger le micrologiciel](V2.X_FR#charger-le-micrologiciel)
-> > 5. [Mise à jour du micrologiciel](V2.X_FR#mise-à-jour-du-micrologiciel)
-***
-> ## Manuel d'utilisation
-> * [Connection](Connection)
-> * [Paramètres Wi-Fi](Paramètres-Wi‐Fi)
-> * [Paramètres-mécaniques](Paramètres-mécaniques)
-
-***
-***
 # [ENGLISH](ENGLISH)
 > ## [Montage Assembly](MECANIQUE-BALANCE-EN)
 ***
@@ -57,4 +27,32 @@
 > * [Paramètres Wi-Fi](Paramètres-Wi‐Fi)
 > * [Paramètres-mécaniques](Paramètres-mécaniques)
 ***
+***
+# [FRANCAIS](FRANCAIS)
+***
+> ## [Montage Mécanique](MECANIQUE-BALANCE-FR)
+***
+> ## [Montage ESP8266](ESP8266_FR)
+> * [Apercu](ESP8266_FR#aper%C3%A7u)
+> * [Montage](ESP8266_FR#montage)
+> > * [Liste de Matériels](ESP8266_FR#liste-du-mat%C3%A9riel)
+> > * [Electronique](ESP8266_FR#electronique)
+> > > 1. [Conf Minimal](ESP8266_FR#conf-minimal)
+> > > 2. [Conf Ecran](ESP8266_FR#conf-ecran)
+> > > 3. [Conf Mesure Batterie](ESP8266_FR#mesure-batterie)
+> > > 4. [Conf PCB](ESP8266_FR#version-pcb)
+***
+> ## [V2.X programation](V2.X_FR)
+> * [Solution 1: pyFlasher](V2.X_FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
+> * [Solution 2: IDE Arduino](V2.X_FR#solution-2--charger-le-firmware-avec-lide-arduino)
+> > 1. [Installer IDE](V2.X_FR#installer-lide-arduino)
+> > 2. [Installation des bibliothèques](V2.X_FR#installer-lide-arduino)
+> > 3. [Outil install page Web](V2.X_FR#installer-lide-arduino)
+> > 4. [Charger le micrologiciel](V2.X_FR#charger-le-micrologiciel)
+> > 5. [Mise à jour du micrologiciel](V2.X_FR#mise-à-jour-du-micrologiciel)
+***
+> ## Manuel d'utilisation
+> * [Connection](Connection)
+> * [Paramètres Wi-Fi](Paramètres-Wi‐Fi)
+> * [Paramètres-mécaniques](Paramètres-mécaniques)
 
