@@ -17,3 +17,15 @@ Disposition mécanique :
 Les pesons 1 + 3 peuvent également se trouver devant la butée, la valeur X1 est alors saisie négative.
 
 ![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_mechanics.png)
+
+# Ecran OLed
+
+Il existe un petit boitier, imprimable en 3D, pour déporter l'écran OLed afin de faciliter la lecture [ICI](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc/Oled%20BOX)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Balance.jpg)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Freecad%203D.jpg)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Screen%20.jpg)
+
+
