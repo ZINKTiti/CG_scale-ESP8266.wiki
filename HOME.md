@@ -18,5 +18,5 @@ Sie finden die gesamte Beschreibung [HIER](https://github.com/nightflyer88/CG_sc
 - [ ] Update the image in FR and EN
 - [ ] Update the EN and DE
 - [ ] ADD AVR in FR
-- [ ] Load the FreeCad file for the balance 5 to 10 Kg
-- [ ] Load OLED Screen Box 3D printed
+- [X] Load the FreeCad file for the balance 5 to 10 Kg
+- [X] Load OLED Screen Box 3D printed
