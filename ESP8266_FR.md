@@ -28,7 +28,7 @@ Materiel|Conf Minimal|Conf avec écran|conf avec Ecran et mesure batterie|Integr
 
 L'électronique est soudée ensemble selon le schéma suivant :
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266_Mini_.png)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Production%20PCB/CG_scale_schema_ESP8266_Mini_.png)
 
 Selon l'implémentation mécanique choisi, si seulement deux cellules de pesée sont requises, la cellule no 3 est omis.
 
@@ -36,7 +36,7 @@ Selon l'implémentation mécanique choisi, si seulement deux cellules de pesée 
 
 L'électronique est soudée ensemble selon le schéma suivant :
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266_OLED_display.png)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Production%20PCB/CG_scale_schema_ESP8266_OLED_display.png)
 
 Selon l'implémentation mécanique choisi, si seulement deux cellules de pesée sont requises, la cellule no 3 est omis.
 
@@ -44,7 +44,7 @@ Selon l'implémentation mécanique choisi, si seulement deux cellules de pesée 
 
 L'électronique est soudée ensemble selon le schéma suivant :
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266.png)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Production%20PCB/CG_scale_schema_ESP8266.png)
 
 Si seulement deux cellules de pesée sont requises, la cellule no 3 est omis.
 Si la mesure de tension n'est pas nécessaire, les deux résistances R1 et R2 peuvent être omises. 
@@ -70,9 +70,9 @@ Le HX711 et l'ESP8266 seront monter sur des supports ou pas à vous de voir.
 
 **Je vous recommande fortement de souder les fils des capteur HX711 directement sur le PCB**
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266_PCB.png)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Production%20PCB/CG_scale_schema_ESP8266_PCB.png)
 
-Vous trouverez l'ensemble des typons pour le PCB [ICI](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc/Production%20PCB)
+Vous trouverez l'ensemble des typons pour le PCB [ICI](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc/Production%20PCB/Production%20PCB)
 
 Vous pouvez aussi extraire les fichiers au format SVG ou Gerber étendu en installant [FRITZING](https://fritzing.org/) et en ouvrant le fichier [CG_scale_schema_ESP8266_PCB.fzz](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc)
 
@@ -94,7 +94,7 @@ Les lignes suivante doivent être modifié :
 
 Cette version réduit le nombre de strap mais demande une modification du code.
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_schema_ESP8266_PCB_Optimise.png)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Production%20PCB/CG_scale_schema_ESP8266_PCB_Optimise.png)
 
 Pour ce PCB il faudrait modifier des settings de la façon suivante avant de loader le firmware dans le PCB
 [settings_ESP8266.h](https://github.com/ZINKTiti/CG_scale-1/blob/4951511ca70f8681d6a32b57f49e70810b5bc2c5/settings_ESP8266.h#L48)
