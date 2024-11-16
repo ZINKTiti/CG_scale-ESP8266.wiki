@@ -10,7 +10,7 @@ As an example, here are some variations of 3D printing:
 
 Or a milled plywood version:
 
-![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/img/CG_Scale_wood.jpeg)
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/img_DE/CG_Scale_wood.jpeg)
 
 Mechanical arrangement:
 
