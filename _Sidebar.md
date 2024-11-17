@@ -73,6 +73,6 @@
   * [Kalibrierung](ESP8266:-Kalibrierung)
 
 ### AVR
-* [Aufbau](AVR:‐Aufbau)
+* [Aufbau](AVR:‐Aufbau) [Aufbau](AVR:‐Aufbau)
 * [Firmware laden](AVR:-Firmware-laden)
 * [Einstellung & Kalibrierung](AVR:-Einstellung-&-Kalibrierung)
