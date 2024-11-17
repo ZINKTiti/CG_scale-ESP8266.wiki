@@ -73,6 +73,6 @@
   * [Kalibrierung](ESP8266:-Kalibrierung)
 
 ### AVR
-[Aufbau](AVR:‐Aufbau)
+* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Aufbau)
 * [Firmware laden](AVR:-Firmware-laden)
 * [Einstellung & Kalibrierung](AVR:-Einstellung-&-Kalibrierung)
