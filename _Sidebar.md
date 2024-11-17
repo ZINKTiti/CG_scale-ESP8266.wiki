@@ -63,16 +63,16 @@
 ***
 
 ### ESP8266
-* [Aufbau](ESP8266:-Aufbau)
+* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Aufbau)
 * Firmware laden
-> * [V2.x](ESP8266:-Firmware-V2.x-laden)
-> * [V1.x (alt)](ESP8266:-Firmware-V1.x-laden)
-* [Betrieb](ESP8266:-Betrieb)
-  * [WiFi Einstellungen](ESP8266:-WiFi-Einstellungen)
-  * [Mechanische Einstellungen](ESP8266:-Mechanische-Einstellungen)
-  * [Kalibrierung](ESP8266:-Kalibrierung)
+> * [V2.x](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Firmware%E2%80%90V2.x%E2%80%90laden)
+> * [V1.x (alt)](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Firmware%E2%80%90V1.x%E2%80%90laden)
+* [Betrieb](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Betrieb)
+  * [WiFi Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90WiFi%E2%80%90Einstellungen)
+  * [Mechanische Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Mechanische%E2%80%90Einstellungen)
+  * [Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Kalibrierung)
 
 ### AVR
 * [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Aufbau)
-* [Firmware laden](AVR:-Firmware-laden)
-* [Einstellung & Kalibrierung](AVR:-Einstellung-&-Kalibrierung)
+* [Firmware laden](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Firmware%E2%80%90laden)
+* [Einstellung & Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Einstellung%E2%80%90&%E2%80%90Kalibrierung)
