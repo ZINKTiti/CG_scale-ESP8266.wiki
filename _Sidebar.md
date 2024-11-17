@@ -65,8 +65,8 @@
 ### ESP8266
 * [Aufbau](ESP8266:-Aufbau)
 * Firmware laden
-* [V2.x](ESP8266:-Firmware-V2.x-laden)
-* [V1.x (alt)](`ESP8266:-Firmware-V1.x-laden)
+> * [V2.x](ESP8266:-Firmware-V2.x-laden)
+> * [V1.x (alt)](ESP8266:-Firmware-V1.x-laden)
 * [Betrieb](ESP8266:-Betrieb)
   * [WiFi Einstellungen](ESP8266:-WiFi-Einstellungen)
   * [Mechanische Einstellungen](ESP8266:-Mechanische-Einstellungen)
