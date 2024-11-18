@@ -13,14 +13,14 @@
 > > > 3. [Conf with batery check](ESP8266_FR#mesure-batterie)
 > > > 4. [Conf PCB](ESP8266_FR#version-pcb)
 ***
-> ## [V2.X programation](V2.X_FR)
-> * [Solution 1: pyFlasher](V2.X_FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
-> * [Solution 2: IDE Arduino](V2.X_FR#solution-2--charger-le-firmware-avec-lide-arduino)
-> > 1. [Installer IDE](V2.X_FR#installer-lide-arduino)
-> > 2. [Installation des bibliothèques](V2.X_FR#installer-lide-arduino)
-> > 3. [Outil install page Web](V2.X_FR#installer-lide-arduino)
-> > 4. [Charger le micrologiciel](V2.X_FR#charger-le-micrologiciel)
-> > 5. [Mise à jour du micrologiciel](V2.X_FR#mise-à-jour-du-micrologiciel)
+> ## [V2.X programation](V2_X-FR)
+> * [Solution 1: pyFlasher](V2_X-FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
+> * [Solution 2: IDE Arduino](V2_X-FR#solution-2--charger-le-firmware-avec-lide-arduino)
+> > 1. [Installer IDE](V2_X-FR#installer-lide-arduino)
+> > 2. [Installation des bibliothèques](V2_X-FR#installer-lide-arduino)
+> > 3. [Outil install page Web](V2_X-FR#installer-lide-arduino)
+> > 4. [Charger le micrologiciel](V2_X-FR#charger-le-micrologiciel)
+> > 5. [Mise à jour du micrologiciel](V2_X-FR#mise-à-jour-du-micrologiciel)
 ***
 > ## Manuel d'utilisation
 > * [Connection](Connection)
@@ -42,14 +42,14 @@
 > > > 3. [Conf Mesure Batterie](ESP8266_FR#mesure-batterie)
 > > > 4. [Conf PCB](ESP8266_FR#version-pcb)
 ***
-> ## [V2.X programation](V2.X_FR)
-> * [Solution 1: pyFlasher](V2.X_FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
-> * [Solution 2: IDE Arduino](V2.X_FR#solution-2--charger-le-firmware-avec-lide-arduino)
-> > 1. [Installer IDE](V2.X_FR#installer-lide-arduino)
-> > 2. [Installation des bibliothèques](V2.X_FR#installer-lide-arduino)
-> > 3. [Outil install page Web](V2.X_FR#installer-lide-arduino)
-> > 4. [Charger le micrologiciel](V2.X_FR#charger-le-micrologiciel)
-> > 5. [Mise à jour du micrologiciel](V2.X_FR#mise-à-jour-du-micrologiciel)
+> ## [V2.X programation](V2_X-FR)
+> * [Solution 1: pyFlasher](V2_X-FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
+> * [Solution 2: IDE Arduino](V2_X-FR#solution-2--charger-le-firmware-avec-lide-arduino)
+> > 1. [Installer IDE](V2_X-FR#installer-lide-arduino)
+> > 2. [Installation des bibliothèques](V2_X-FR#installer-lide-arduino)
+> > 3. [Outil install page Web](V2_X-FR#installer-lide-arduino)
+> > 4. [Charger le micrologiciel](V2_X-FR#charger-le-micrologiciel)
+> > 5. [Mise à jour du micrologiciel](V2_X-FR#mise-à-jour-du-micrologiciel)
 ***
 > ## Manuel d'utilisation
 > * [Connection](Connection)
@@ -63,16 +63,16 @@
 ***
 
 ### ESP8266
-* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Aufbau)
+* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Aufbau)
 * Firmware laden
-> * [V2.x](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Firmware%E2%80%90V2.x%E2%80%90laden)
-> * [V1.x (alt)](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Firmware%E2%80%90V1.x%E2%80%90laden)
-* [Betrieb](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Betrieb)
-  * [WiFi Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90WiFi%E2%80%90Einstellungen)
-  * [Mechanische Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Mechanische%E2%80%90Einstellungen)
-  * [Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266:%E2%80%90Kalibrierung)
+> * [V2.x](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Firmware%E2%80%90V2.x%E2%80%90laden)
+> * [V1.x (alt)](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Firmware%E2%80%90V1.x%E2%80%90laden)
+* [Betrieb](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Betrieb)
+  * [WiFi Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90WiFi%E2%80%90Einstellungen)
+  * [Mechanische Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Mechanische%E2%80%90Einstellungen)
+  * [Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Kalibrierung)
 
 ### AVR
-* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Aufbau)
-* [Firmware laden](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Firmware%E2%80%90laden)
-* [Einstellung & Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR:%E2%80%90Einstellung%E2%80%90&%E2%80%90Kalibrierung)
+* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR_%E2%80%90Aufbau)
+* [Firmware laden](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR_%E2%80%90Firmware%E2%80%90laden)
+* [Einstellung & Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR_%E2%80%90Einstellung%E2%80%90&%E2%80%90Kalibrierung)
