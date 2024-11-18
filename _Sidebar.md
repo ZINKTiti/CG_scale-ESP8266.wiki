@@ -63,7 +63,7 @@
 ***
 
 ### ESP8266
-* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Aufbau)
+* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR%E2%80%90Aufbau)
 * Firmware laden
 > * [V2.x](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Firmware%E2%80%90V2.x%E2%80%90laden)
 > * [V1.x (alt)](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Firmware%E2%80%90V1.x%E2%80%90laden)
@@ -73,6 +73,6 @@
   * [Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266-%E2%80%90Kalibrierung)
 
 ### AVR
-* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR_%E2%80%90Aufbau)
-* [Firmware laden](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR_%E2%80%90Firmware%E2%80%90laden)
-* [Einstellung & Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR_%E2%80%90Einstellung%E2%80%90&%E2%80%90Kalibrierung)
+* [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR%E2%80%90Aufbau)
+* [Firmware laden](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR%E2%80%90Firmware%E2%80%90laden)
+* [Einstellung & Kalibrierung](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/AVR%E2%80%90Einstellung%E2%80%90&%E2%80%90Kalibrierung)
