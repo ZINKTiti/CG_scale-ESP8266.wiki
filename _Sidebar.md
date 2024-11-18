@@ -42,14 +42,14 @@
 > > > 3. [Conf Mesure Batterie](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266_FR#mesure-batterie)
 > > > 4. [Conf PCB](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266_FR#version-pcb)
 ***
-> ## [V2.X programation](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR)
-> * [Solution 1: pyFlasher](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
-> * [Solution 2: IDE Arduino](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#solution-2--charger-le-firmware-avec-lide-arduino)
-> > 1. [Installer IDE](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#installer-lide-arduino)
-> > 2. [Installation des bibliothèques](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#installer-lide-arduino)
-> > 3. [Outil install page Web](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#installer-lide-arduino)
-> > 4. [Charger le micrologiciel](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#charger-le-micrologiciel)
-> > 5. [Mise à jour du micrologiciel](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X-FR#mise-à-jour-du-micrologiciel)
+> ## [V2.X programation](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR)
+> * [Solution 1: pyFlasher](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#solution-1--charger-le-firmware-avec-nodemcu-pyflasher)
+> * [Solution 2: IDE Arduino](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#solution-2--charger-le-firmware-avec-lide-arduino)
+> > 1. [Installer IDE](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#installer-lide-arduino)
+> > 2. [Installation des bibliothèques](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#installer-lide-arduino)
+> > 3. [Outil install page Web](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#installer-lide-arduino)
+> > 4. [Charger le micrologiciel](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#charger-le-micrologiciel)
+> > 5. [Mise à jour du micrologiciel](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/V2_X%E2%80%90FR#mise-à-jour-du-micrologiciel)
 ***
 > ## Manuel d'utilisation
 > * [Connection](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/Connection)
