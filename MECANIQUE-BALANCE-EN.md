@@ -17,3 +17,13 @@ Mechanical arrangement:
 Weighing cells 1 + 3 can also be located in front of the stop, the value X1 is then entered negative.
 
 ![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_mechanics.png)
+
+# Screen Oled
+
+There is a small box, 3D printable, to move the OLed screen to facilitate reading [HERE](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc/Oled%20BOX)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Balance.jpg)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Freecad%203D.jpg)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Screen%20.jpg)
