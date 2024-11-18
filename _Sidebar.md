@@ -65,8 +65,8 @@
 ### ESP8266
 * [Aufbau](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Aufbau)
 * Firmware laden
-> * [V2.x](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Firmware%E2%80%90V2.x%E2%80%90laden)
-> * [V1.x (alt)](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Firmware%E2%80%90V1.x%E2%80%90laden)
+> * [V2.x](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Firmware%E2%80%90V2_x%E2%80%90laden)
+> * [V1.x (alt)](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Firmware%E2%80%90V1_x%E2%80%90laden)
 * [Betrieb](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Betrieb)
   * [WiFi Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90WiFi%E2%80%90Einstellungen)
   * [Mechanische Einstellungen](https://github.com/ZINKTiti/CG_scale-ESP8266/wiki/ESP8266%E2%80%90Mechanische%E2%80%90Einstellungen)
