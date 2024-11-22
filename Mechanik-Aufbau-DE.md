@@ -16,3 +16,13 @@ Oder eine Version gefräst aus Sperrholz:
 Die Wiegezellen 1 + 3 dürfen auch vor dem Anschlag sein, der Wert X1 wird dann negativ eingegeben.
 
 ![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/CG_scale_mechanics.png)
+
+# OLed-Bildschirm
+
+Es gibt eine kleine Box, die in 3D gedruckt werden kann, um den OLed-Bildschirm zu verschieben und das Lesen zu erleichtern [HIER](https://github.com/ZINKTiti/CG_scale-1/tree/master/Doc/Oled%20BOX)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Balance.jpg)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Freecad%203D.jpg)
+
+![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Oled%20BOX/img/Screen%20.jpg)
