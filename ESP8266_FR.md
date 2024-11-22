@@ -102,7 +102,9 @@ Les lignes suivante doivent être modifié :
 
 ## Version PCB Optimiser
 
-Cette version réduit le nombre de strap mais demande une modification du code.
+:warning: ATTENTION :warning: |
+:--:|
+**Cette version réduit le nombre de strap mais demande une modification du code.**|
 
 Voici le PCB pour la balance:
 
