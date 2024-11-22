@@ -68,6 +68,16 @@ Cette version intègre l'ESP8266, les HX711, un régulateur de tension qui perme
 Le calcul des résistances est légèrement diffèrent car il faut tenir compte de la résistance interne de la diode D1.
 Le HX711 et l'ESP8266 seront monter sur des supports ou pas à vous de voir.
 
+On trouve dans le commerce deux largeur pour les ESP8266. Ce PCB est compatible des deux largeurs.
+
+[ESP8266 largeur 26mm](https://www.amazon.fr/AZDelivery-NodeMCU-ESP8266-d%C3%A9veloppement-Development/dp/B06Y1LZLLY/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.IM0hqJW1c1bLGI3L9RFDTmQr87FDlf-3LM5dZXcF2jVJsLJ3f47XO3WC0-UJuVpzIU3CgoDdhI1HHOsUZgfJi3W6wf9hgPjSl4K8UvJmaj1BR2E8_XwgdNK7tKVdosLFa1SXUeMAUpLCxq-HU1KVnKQ3attn1Cpl5nlH9beDuxHzM32wAc2map_0Ryeldf8SBej0-1yG7L7RWgGQB4hkL5rkd3fQpmzN_KJg2H3kkyaimClohhrqNhVkjtt_bei6pmM8a2yP5BL1YwWSo3sLFWanE14HA0Q41V9E3PrlFpo.XC46CgWA02j2YMSv0CVeT-RBQ8KmeFq6OorV1njxXjk&dib_tag=se&keywords=ESP%2B8266&nsdOptOutParam=true&qid=1732317572&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)
+
+![](https://github.com/ZINKTiti/CG_scale-ESP8266/blob/master/Doc/img_All/ESP8266_26mm.jpg)
+
+[ESP8266 largeur 31mm](https://www.amazon.fr/DUBEUYEW-d%C3%A9veloppement-Internet-Micropython-Nouvelle/dp/B0B4DWS9C5/ref=sr_1_9?dib=eyJ2IjoiMSJ9.IM0hqJW1c1bLGI3L9RFDTmQr87FDlf-3LM5dZXcF2jVJsLJ3f47XO3WC0-UJuVpzIU3CgoDdhI1HHOsUZgfJi3W6wf9hgPjSl4K8UvJmaj1BR2E8_XwgdNK7tKVdosLFa1SXUeMAUpLCxq-HU1KVnKQ3attn1Cpl5nlH9beDuxHzM32wAc2map_0Ryeldf8SBej0-1yG7L7RWgGQB4hkL5rkd3fQpmzN_KJg2H3kkyaimClohhrqNhVkjtt_bei6pmM8a2yP5BL1YwWSo3sLFWanE14HA0Q41V9E3PrlFpo.XC46CgWA02j2YMSv0CVeT-RBQ8KmeFq6OorV1njxXjk&dib_tag=se&keywords=ESP+8266&nsdOptOutParam=true&qid=1732317572&sr=8-9)
+
+![](https://github.com/ZINKTiti/CG_scale-ESP8266/blob/master/Doc/img_All/ESP8266_31mm.jpg)
+
 **Je vous recommande fortement de souder les fils des capteur HX711 directement sur le PCB**
 
 ![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Fritzing/CG_scale_schema_ESP8266_PCB.png)
@@ -93,6 +103,8 @@ Les lignes suivante doivent être modifié :
 ## Version PCB Optimiser
 
 Cette version réduit le nombre de strap mais demande une modification du code.
+
+Voici le PCB pour la balance:
 
 ![](https://github.com/ZINKTiti/CG_scale-1/blob/master/Doc/Fritzing/CG_scale_schema_ESP8266_PCB_Optimise.png)
 
